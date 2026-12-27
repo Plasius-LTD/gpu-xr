@@ -20,6 +20,23 @@ Apache-2.0. ESM + CJS builds.
 npm install @plasius/gpu-xr
 ```
 
+### TypeScript
+
+The public declarations use `XRSession` and `XRSessionInit`. For a TypeScript
+consumer with the DOM library, install the WebXR declarations in your app:
+
+```sh
+npm install --save-dev @types/webxr
+```
+
+Include `"webxr"` in `compilerOptions.types` in your `tsconfig.json`. Keep any
+existing entries. For example, change `["node"]` to `["node", "webxr"]`.
+
+Verified with TypeScript 6.0.3 and 7.0.2, `@types/webxr` 0.5.24, strict NodeNext
+compilation of `.mts` and `.cts` consumers, ES2022 and DOM libraries, and
+`skipLibCheck: false`. These declarations provide types only. Check WebXR
+support at runtime before starting a session.
+
 ## Usage
 
 ```js

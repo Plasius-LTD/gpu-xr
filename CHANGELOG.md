@@ -10,6 +10,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Document how strict TypeScript consumers can load WebXR declarations while retaining existing ambient types (#43).
+
 ## [0.1.20] - 2026-12-02
 
 - Patch the compatible development process-launcher lock entry and retain installed argument-parser/child-process regressions (#40).
