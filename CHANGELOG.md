@@ -10,6 +10,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.1.21] - 2026-12-27
+
 - Document how strict TypeScript consumers can load WebXR declarations while retaining existing ambient types (#43).
 
 ## [0.1.20] - 2026-12-02
@@ -214,7 +216,8 @@ All notable changes to this project will be documented in this file.
 [0.1.16]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.16
 [0.1.17]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.17
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-xr/compare/v0.1.20...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-xr/compare/v0.1.21...HEAD
 [0.1.18]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.18
 [0.1.19]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.19
 [0.1.20]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.20
+[0.1.21]: https://github.com/Plasius-LTD/gpu-xr/releases/tag/v0.1.21
